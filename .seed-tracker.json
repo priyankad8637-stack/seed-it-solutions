@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T02:06:00.430Z",
+  "lastSynced": "2026-12-21T02:15:05.628Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -362,6 +362,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-21T02:06:00.430Z"
+    },
+    "Q0.42": {
+      "questionId": "Q0.42",
+      "title": "Student Grade Calculator",
+      "slug": "basic-level-1-conditional-statements-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.42-student-grade-calculator",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-21T02:15:05.628Z"
     }
   },
   "projects": {}
