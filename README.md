@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-20%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-20-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-21%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-21-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 20 | Math |
+| **Level 1** | 21 | Arrays, Math |
 
 ### Languages Breakdown
 
-- **PYTHON3**: 20 solutions
+- **PYTHON3**: 21 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-23 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | python3 | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
 | 2026-12-21 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
 | 2026-12-21 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 | 2026-12-21 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
@@ -44,7 +45,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (20 Problems)</b></summary>
+<summary><b>Level 1 (21 Problems)</b></summary>
+
+#### Arrays (1)
+
+- [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) — `Beginner` (python3)
 
 #### Math (20)
 

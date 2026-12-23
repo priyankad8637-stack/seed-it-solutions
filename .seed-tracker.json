@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T02:15:05.628Z",
+  "lastSynced": "2026-12-23T02:20:41.126Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -381,6 +381,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-21T02:15:05.628Z"
+    },
+    "Q0.145": {
+      "questionId": "Q0.145",
+      "title": "Print Array in Reverse Order",
+      "slug": "basic-level-0-arrays-3",
+      "category": "Arrays",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-23T02:20:41.126Z"
     }
   },
   "projects": {}
