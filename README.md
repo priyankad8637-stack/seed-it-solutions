@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-23%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-23-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-24%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-24-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 23 | Arrays, Math |
+| **Level 1** | 24 | Arrays, Math |
 
 ### Languages Breakdown
 
-- **PYTHON3**: 23 solutions
+- **PYTHON3**: 24 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.46-classify-character-type) |
 | 2026-12-23 | [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) | Level 1 | Arrays | `Beginner` | python3 | [View](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) |
 | 2026-12-23 | [Q0.143 - Read and Print Array Elements](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) | Level 1 | Arrays | `Beginner` | python3 | [View](./Problems/Level-1/Arrays/Q0.143-read-and-print-array-elements) |
 | 2026-12-23 | [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) | Level 1 | Arrays | `Beginner` | python3 | [View](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) |
@@ -47,7 +48,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (23 Problems)</b></summary>
+<summary><b>Level 1 (24 Problems)</b></summary>
 
 #### Arrays (3)
 
@@ -55,7 +56,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) — `Beginner` (python3)
 - [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) — `Beginner` (python3)
 
-#### Math (20)
+#### Math (21)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python3)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3)
@@ -77,6 +78,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) — `Beginner` (python3)
 - [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) — `Beginner` (python3)
 - [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) — `Beginner` (python3)
+- [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) — `Beginner` (python3)
 
 </details>
 
