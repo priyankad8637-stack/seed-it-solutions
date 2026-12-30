@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-29T04:04:20.845Z",
+  "lastSynced": "2026-12-30T16:11:41.400Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -457,6 +457,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-29T04:04:20.845Z"
+    },
+    "Q0.36": {
+      "questionId": "Q0.36",
+      "title": "Divisibility by 3 and 5 (Hi-Hello)",
+      "slug": "basic-level-0-conditional-statements-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-30T16:11:41.400Z"
     }
   },
   "projects": {}
