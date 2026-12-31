@@ -4,22 +4,23 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-28%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-28-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-29%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-29-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 28 | Arrays, Math |
+| **Level 1** | 29 | Arrays, Math |
 
 ### Languages Breakdown
 
-- **PYTHON3**: 28 solutions
+- **PYTHON3**: 29 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) |
 | 2026-12-31 | [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) |
 | 2026-12-31 | [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.37-leap-year-checker) |
 | 2026-12-31 | [Q0.39 - Day of Week from Number](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.39-day-of-week-from-number) |
@@ -44,12 +45,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
 | 2026-12-18 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
 | 2026-12-18 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
-| 2026-12-18 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (28 Problems)</b></summary>
+<summary><b>Level 1 (29 Problems)</b></summary>
 
 #### Arrays (3)
 
@@ -57,7 +57,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Sum of Array Elements](./Problems/Level-1/Arrays/Q0.144-sum-of-array-elements) — `Beginner` (python3)
 - [Q0.145 - Print Array in Reverse Order](./Problems/Level-1/Arrays/Q0.145-print-array-in-reverse-order) — `Beginner` (python3)
 
-#### Math (25)
+#### Math (26)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python3)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3)
@@ -84,6 +84,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) — `Beginner` (python3)
 - [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) — `Beginner` (python3)
 - [Q0.49 - Find Cartesian Quadrant of Point](./Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point) — `Beginner` (python3)
+- [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) — `Beginner` (python3)
 
 </details>
 

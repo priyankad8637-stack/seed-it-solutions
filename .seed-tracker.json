@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T16:28:39.217Z",
+  "lastSynced": "2026-12-31T16:34:08.822Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -533,6 +533,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-31T16:28:39.217Z"
+    },
+    "Q0.52": {
+      "questionId": "Q0.52",
+      "title": "Print Numbers from 1 to N",
+      "slug": "basic-level-0-looping-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-31T16:34:08.822Z"
     }
   },
   "projects": {}
