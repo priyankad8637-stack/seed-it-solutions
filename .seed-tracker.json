@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T04:01:52.850Z",
+  "lastSynced": "2026-12-31T16:28:39.217Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -514,6 +514,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-31T04:01:52.850Z"
+    },
+    "Q0.49": {
+      "questionId": "Q0.49",
+      "title": "Find Cartesian Quadrant of Point",
+      "slug": "basic-level-1-conditional-statements-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.49-find-cartesian-quadrant-of-point",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-31T16:28:39.217Z"
     }
   },
   "projects": {}
